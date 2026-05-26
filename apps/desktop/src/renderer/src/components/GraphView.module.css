@@ -1,0 +1,77 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--oc-bg);
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--oc-border);
+  font-size: 12px;
+  color: var(--oc-text-muted);
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.select {
+  padding: 4px 8px;
+  border-radius: 4px;
+  border: 1px solid var(--oc-border);
+  background: var(--oc-bg);
+  color: var(--oc-text);
+}
+
+.btn {
+  padding: 4px 10px;
+  border: 1px solid var(--oc-border);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--oc-text-muted);
+  font-size: 12px;
+}
+
+.btn:hover {
+  color: var(--oc-text);
+}
+
+.canvasWrap {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+}
+
+.canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+
+.stat {
+  margin-right: auto;
+  color: var(--oc-text-muted);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  text-align: center;
+  color: var(--oc-text-muted);
+  font-size: 14px;
+  pointer-events: none;
+  background: rgba(30, 30, 30, 0.85);
+}

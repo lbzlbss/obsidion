@@ -1,0 +1,60 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 15vh;
+  z-index: 1000;
+}
+
+.modal {
+  width: 520px;
+  max-height: 400px;
+  background: var(--oc-bg-secondary);
+  border: 1px solid var(--oc-border);
+  border-radius: 10px;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.4);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.input {
+  width: 100%;
+  padding: 14px 16px;
+  border: none;
+  border-bottom: 1px solid var(--oc-border);
+  background: var(--oc-bg);
+  color: var(--oc-text);
+  font-size: 15px;
+}
+
+.input:focus {
+  outline: none;
+}
+
+.list {
+  margin: 0;
+  padding: 4px 0;
+  list-style: none;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.item {
+  display: block;
+  width: 100%;
+  padding: 8px 16px;
+  border: none;
+  background: transparent;
+  color: var(--oc-text);
+  font-size: 14px;
+  text-align: left;
+}
+
+.item:hover,
+.itemActive {
+  background: rgba(127, 109, 242, 0.15);
+}

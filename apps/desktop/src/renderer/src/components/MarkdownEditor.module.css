@@ -1,0 +1,13 @@
+.root {
+  height: 100%;
+  overflow: hidden;
+}
+
+.root .cm-editor {
+  height: 100%;
+}
+
+.root .cm-scroller {
+  overflow: auto;
+  font-family: var(--oc-mono);
+}

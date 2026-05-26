@@ -1,0 +1,21 @@
+.root {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 24px;
+  padding: 0 12px;
+  font-size: 11px;
+  color: var(--oc-text-muted);
+  border-top: 1px solid var(--oc-border);
+  background: var(--oc-bg-secondary);
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.sep {
+  opacity: 0.5;
+}

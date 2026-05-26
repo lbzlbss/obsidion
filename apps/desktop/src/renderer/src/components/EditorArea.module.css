@@ -1,0 +1,102 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.tabs {
+  display: flex;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--oc-border);
+  background: var(--oc-bg-secondary);
+  min-height: 36px;
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  border-right: 1px solid var(--oc-border);
+  max-width: 200px;
+}
+
+.tabActive {
+  background: var(--oc-bg);
+}
+
+.tabLabel {
+  flex: 1;
+  padding: 8px 4px 8px 12px;
+  border: none;
+  background: transparent;
+  color: var(--oc-text-muted);
+  font-size: 12px;
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tabActive .tabLabel {
+  color: var(--oc-text);
+}
+
+.tabClose {
+  padding: 4px 8px;
+  border: none;
+  background: transparent;
+  color: var(--oc-text-muted);
+  font-size: 14px;
+}
+
+.tabClose:hover {
+  color: var(--oc-text);
+}
+
+.modeBtn {
+  margin-left: auto;
+  margin-right: 8px;
+  padding: 4px 10px;
+  border: 1px solid var(--oc-border);
+  border-radius: 6px;
+  background: var(--oc-bg);
+  color: var(--oc-text-muted);
+  font-size: 11px;
+  flex-shrink: 0;
+}
+
+.modeBtn:hover {
+  color: var(--oc-text);
+}
+
+.editorWrap {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.editorWrap.split {
+  flex-direction: row;
+}
+
+.editorWrap.split > * {
+  flex: 1;
+  min-width: 0;
+  border-right: 1px solid var(--oc-border);
+}
+
+.editorWrap.split > *:last-child {
+  border-right: none;
+}
+
+.editorWrap.previewOnly > :first-child {
+  display: none;
+}
+
+.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: var(--oc-text-muted);
+}

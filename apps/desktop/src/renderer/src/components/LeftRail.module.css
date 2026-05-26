@@ -1,0 +1,45 @@
+.root {
+  display: flex;
+  height: 100%;
+}
+
+.rail {
+  display: flex;
+  flex-direction: column;
+  width: 44px;
+  border-right: 1px solid var(--oc-border);
+  background: var(--oc-bg);
+  padding: 8px 0;
+  gap: 4px;
+}
+
+.railBtn {
+  width: 36px;
+  height: 36px;
+  margin: 0 auto;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.railBtn:hover {
+  background: var(--oc-bg-tertiary);
+}
+
+.railBtn.active {
+  background: rgba(127, 109, 242, 0.25);
+}
+
+.panel {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.hint {
+  padding: 16px;
+  font-size: 12px;
+  color: var(--oc-text-muted);
+}

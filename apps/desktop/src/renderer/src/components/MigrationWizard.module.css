@@ -1,0 +1,97 @@
+.root {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: var(--oc-bg);
+}
+
+.card {
+  width: min(440px, 92vw);
+  padding: 32px;
+  border-radius: 12px;
+  background: var(--oc-bg-secondary);
+  border: 1px solid var(--oc-border);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+.title {
+  margin: 0 0 8px;
+  font-size: 24px;
+  color: var(--oc-text);
+}
+
+.subtitle {
+  margin: 0 0 24px;
+  color: var(--oc-text-muted);
+  font-size: 14px;
+}
+
+.primary,
+.secondary {
+  display: block;
+  width: 100%;
+  padding: 10px 16px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+}
+
+.primary {
+  background: var(--oc-accent);
+  color: #fff;
+}
+
+.secondary {
+  margin-top: 16px;
+  background: var(--oc-bg-tertiary);
+  color: var(--oc-text);
+  border: 1px solid var(--oc-border);
+}
+
+.primary:disabled,
+.secondary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.hint {
+  margin: 0 0 12px;
+  font-size: 12px;
+  color: var(--oc-text-muted);
+}
+
+.progress {
+  margin-top: 16px;
+}
+
+.progressBar {
+  height: 4px;
+  background: var(--oc-bg-tertiary);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: var(--oc-accent);
+  transition: width 0.2s;
+}
+
+.progressText {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--oc-text-muted);
+}
+
+.toast {
+  margin-top: 12px;
+  padding: 8px;
+  font-size: 12px;
+  border-radius: 4px;
+  background: var(--oc-bg-tertiary);
+  color: var(--oc-text);
+}

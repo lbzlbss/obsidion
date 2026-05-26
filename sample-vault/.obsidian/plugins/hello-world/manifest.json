@@ -1,0 +1,9 @@
+{
+  "id": "hello-world",
+  "name": "Hello World",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "M4 示例插件：注册一条命令",
+  "author": "obsidion",
+  "isDesktopOnly": true
+}

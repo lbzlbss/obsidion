@@ -1,0 +1,60 @@
+:root {
+  --oc-bg: #1e1e1e;
+  --oc-bg-secondary: #262626;
+  --oc-bg-tertiary: #2d2d2d;
+  --oc-border: #3a3a3a;
+  --oc-text: #dcddde;
+  --oc-text-muted: #999;
+  --oc-accent: #7f6df2;
+  --oc-accent-hover: #8f82f5;
+  --oc-sidebar-width: 260px;
+  --oc-right-width: 280px;
+  --oc-font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --oc-mono: 'Consolas', 'Monaco', 'Courier New', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  font-family: var(--oc-font);
+  font-size: 14px;
+  color: var(--oc-text);
+  background: var(--oc-bg);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input {
+  font-family: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--oc-border);
+  border-radius: 4px;
+}
+
+html.theme-light {
+  --oc-bg: #ffffff;
+  --oc-bg-secondary: #f5f5f7;
+  --oc-bg-tertiary: #ebebef;
+  --oc-border: #d4d4d8;
+  --oc-text: #1e1e1e;
+  --oc-text-muted: #71717a;
+  --oc-accent: #6d5ce8;
+  --oc-accent-hover: #5b4ed4;
+}

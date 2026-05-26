@@ -1,0 +1,148 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--oc-border);
+}
+
+.modeBar {
+  display: flex;
+  gap: 4px;
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--oc-border);
+}
+
+.modeBtn {
+  flex: 1;
+  padding: 4px 8px;
+  font-size: 11px;
+  border: 1px solid var(--oc-border);
+  border-radius: 4px;
+  background: var(--oc-bg-secondary);
+  color: var(--oc-text-muted);
+  cursor: pointer;
+}
+
+.modeActive {
+  background: var(--oc-accent);
+  border-color: var(--oc-accent);
+  color: #fff;
+}
+
+.label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--oc-text-muted);
+}
+
+.count {
+  flex: 1;
+  margin-left: 8px;
+  font-size: 11px;
+  color: var(--oc-text-muted);
+}
+
+.warn {
+  margin: 0;
+  padding: 8px 10px;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #c9a227;
+  background: rgba(201, 162, 39, 0.1);
+  border-bottom: 1px solid var(--oc-border);
+}
+
+.badge {
+  margin-left: 6px;
+  font-size: 10px;
+  color: var(--oc-text-muted);
+  opacity: 0.85;
+}
+
+.iconBtn {
+  width: 24px;
+  height: 24px;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--oc-text-muted);
+  font-size: 18px;
+  line-height: 1;
+}
+
+.iconBtn:hover {
+  background: var(--oc-bg-tertiary);
+  color: var(--oc-text);
+}
+
+.tree {
+  flex: 1;
+  overflow-y: auto;
+  padding: 4px 0;
+}
+
+.empty {
+  padding: 12px;
+  color: var(--oc-text-muted);
+  font-size: 12px;
+}
+
+.folder {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 100%;
+}
+
+.file {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  color: var(--oc-text-muted);
+  font-size: 13px;
+  text-align: left;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-right: 8px;
+}
+
+.fileName {
+  color: var(--oc-text);
+}
+
+.filePath {
+  font-size: 10px;
+  color: var(--oc-text-muted);
+  opacity: 0.75;
+  margin-top: 1px;
+}
+
+.file:hover,
+.folder:hover {
+  background: var(--oc-bg-tertiary);
+  color: var(--oc-text);
+}
+
+.file.active {
+  background: rgba(127, 109, 242, 0.2);
+  color: var(--oc-text);
+}
+
+.chevron {
+  width: 14px;
+  font-size: 10px;
+  margin-right: 4px;
+}
